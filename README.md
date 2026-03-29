@@ -1,8 +1,9 @@
-# midi_parse
+# midi-parse
 
-midi_parse: Single-file Python CLI tool. Zero dependencies, Python 3.8+.
+MIDI file parser/generator. Zero dependencies, single file, Python 3.8+.
 
 ## Usage
+
 ```bash
-python3 midi_parse.py --test
+python3 midi_parse.py --help
 ```
